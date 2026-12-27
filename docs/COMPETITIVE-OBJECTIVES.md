@@ -1,0 +1,5 @@
+# Competitive objectives
+
+> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-27T17:15:24+00:00 · Status: Planning
+
+LibreTube and NewPipe are primary references; SmartTube is a TV benchmark. Evaluate exact upstream source and current limitations before importing; NewPipeExtractor is a candidate, Piped an optional backend candidate. Objectives: native TV/mobile parity, local portable library, eligible default ad filtering with configurable sponsor skips, accessible remote navigation, visible provider failure and privacy choices, zero first-party tracking, no mandatory account. Proposed targets: Android cold startup <1.5s, TV <2.5s, cached search <200ms, local recommendations <500ms, healthy LAN handoff <3s; define benchmark hardware and protocol before measuring. 100% essential TV remote workflows, zero unresolved critical security defects at Stable. No measured superiority claimed.

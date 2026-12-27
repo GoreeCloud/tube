@@ -1,0 +1,5 @@
+# Tube engineering instructions
+
+> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-27T17:15:24+00:00 · Status: Planning
+
+Use Kotlin and native Compose/TV Compose; share domain/player/provider policy but preserve platform-specific UI. Check current governing standards and scoped instructions. Require approved application artwork before executable source implementation. Use synthetic fixtures and provider-specific capability gates, explicit unsupported/failure states and privacy controls. Do not bypass DRM or paid entitlements. Protect credentials and history; no private information in public GitHub. Use protected PR workflow, exact-revision tests, provenance/license review and documented self-review. Do not claim implementation, release or deployment without evidence. Keep repository documents and owning project records aligned.
