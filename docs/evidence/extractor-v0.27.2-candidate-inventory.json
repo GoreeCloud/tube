@@ -1,0 +1,165 @@
+{
+  "schema": "tube-candidate-dependency-inventory/v1",
+  "captured_at": "2026-12-28T12:43:45+00:00",
+  "status": "incomplete_candidate_not_resolved_sbom",
+  "scope": "NewPipeExtractor release and direct POM dependencies plus identified annotations edge; excludes full Tube build, optional/provided/build/test dependencies and unresolved parent or Gradle metadata effects",
+  "source_revision": "e76654f392ba369199e9bbbed4fcd846cfc3b10d",
+  "components": [
+    {
+      "coordinate": "com.github.teamnewpipe:NewPipeExtractor",
+      "version": "v0.27.2",
+      "local_jar_sha256": "e12eecefc24f4c6afde0b06b1b54ccce8c95e25e0a8a3460dcb14190808444d1",
+      "license_evidence": "GPL-3.0-or-later: release README, POM and sampled notices",
+      "checksum_sidecar": "unavailable",
+      "scope": "candidate root",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib",
+      "version": "2.5.0",
+      "local_jar_sha256": "6163cdd7e635d01bf9f0329f9b4e7f67bb46454497c235e82d129fee470183a7",
+      "license_evidence": "Apache-2.0",
+      "checksum_sidecar": "unavailable",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "com.github.TeamNewPipe:nanojson",
+      "version": "e9d656ddb49a412a5a0a5d5ef20ca7ef09549996",
+      "local_jar_sha256": "d495881a322b3c72e5d43284afd7d7021520028ca8b7c6ba861e3fd8d90614d5",
+      "license_evidence": "Apache-2.0 sampled JsonParser.java header; no root license file or POM grant observed",
+      "checksum_sidecar": "unavailable",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "org.jsoup:jsoup",
+      "version": "1.24.1",
+      "local_jar_sha256": "fabbb4aaf7fb5340aed0613826ecd110427999d765d8e0367cedde2950d7097c",
+      "license_evidence": "The MIT License",
+      "checksum_sidecar": "matching SHA-256 sidecar",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "com.google.code.findbugs:jsr305",
+      "version": "3.0.2",
+      "local_jar_sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "license_evidence": "The Apache Software License, Version 2.0",
+      "checksum_sidecar": "unavailable",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "com.google.protobuf:protobuf-javalite",
+      "version": "4.37.0",
+      "local_jar_sha256": "6f3b270f8d5ce252328c62d103f180bb3f8ca02528652288e4536fc059f890f8",
+      "license_evidence": "BSD-3-Clause protobuf-parent POM; child has no explicit license declaration",
+      "checksum_sidecar": "unavailable",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "org.mozilla:rhino",
+      "version": "1.8.1",
+      "local_jar_sha256": "98a06d42bdd69da15bf9c2a7812b4cfe648ca9e64fe8baaeb502a32b0ed2c8ac",
+      "license_evidence": "Mozilla Public License, Version 2.0",
+      "checksum_sidecar": "matching SHA-256 sidecar",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "org.mozilla:rhino-engine",
+      "version": "1.8.1",
+      "local_jar_sha256": "ff38ad60aa32a23942f60242a433a2583a5407841745510754a43e0e61dd95cf",
+      "license_evidence": "Mozilla Public License, Version 2.0",
+      "checksum_sidecar": "matching SHA-256 sidecar",
+      "scope": "direct declared",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    },
+    {
+      "coordinate": "org.jetbrains:annotations",
+      "version": "13.0",
+      "local_jar_sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+      "license_evidence": "Apache-2.0 POM",
+      "checksum_sidecar": "not queried",
+      "scope": "identified transitive",
+      "advisories": {
+        "osv_matches": 0,
+        "github_reviewed_matches": 0
+      },
+      "admission": "pending"
+    }
+  ],
+  "declared_edges": [
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "org.jetbrains.kotlin:kotlin-stdlib@2.5.0"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "com.github.TeamNewPipe:nanojson@e9d656ddb49a412a5a0a5d5ef20ca7ef09549996"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "org.jsoup:jsoup@1.24.1"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "com.google.code.findbugs:jsr305@3.0.2"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "com.google.protobuf:protobuf-javalite@4.37.0"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "org.mozilla:rhino@1.8.1"
+    },
+    {
+      "from": "com.github.teamnewpipe:NewPipeExtractor@v0.27.2",
+      "to": "org.mozilla:rhino-engine@1.8.1"
+    },
+    {
+      "from": "org.jetbrains.kotlin:kotlin-stdlib@2.5.0",
+      "to": "org.jetbrains:annotations@13.0"
+    },
+    {
+      "from": "org.mozilla:rhino-engine@1.8.1",
+      "to": "org.mozilla:rhino@1.8.1"
+    }
+  ],
+  "advisory_limitations": "Exact-coordinate queries on 2026-12-28 returned no matching records; coverage can be incomplete, particularly JitPack coordinates. Not a full security assessment."
+}

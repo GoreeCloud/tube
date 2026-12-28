@@ -1,0 +1,232 @@
+{
+  "schema": "tube-playback-acceptance-plan/v1",
+  "status": "planning_only",
+  "timeline_unit": "integer milliseconds; half-open intervals",
+  "fixture_scope": "owner-authorized synthetic or local test data; no real external media required for baseline",
+  "cases": [
+    {
+      "id": "CP-01",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Owner-authorized fixture; supported category; enabled; segment [10000,15000) ms; playhead 10000",
+      "expected": "Skip to 15000 once, preserve surrounding content",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-02",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Same fixture; category disabled",
+      "expected": "No automatic skip",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-03",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Provider capability unknown or unsupported",
+      "expected": "No automatic filtering; explicit unavailable reason",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-04",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Channel exception enabled",
+      "expected": "Preserve segment despite global setting",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-05",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Duplicate intervals with identical source and identity",
+      "expected": "Deduplicate; at most one action",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-06",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Negative start, reversed endpoints, end beyond duration, or nonfinite value",
+      "expected": "Reject malformed interval; do not change playhead",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-07",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Conflicting overlapping intervals with different labels",
+      "expected": "Reject ambiguous automatic action; preserve content",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-08",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "User undoes automatic skip",
+      "expected": "Restore pre-skip position; suppress repeat for that segment until explicit re-enable or new playback",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-09",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "User explicitly seeks into skipped segment",
+      "expected": "Respect intentional seek; avoid immediate automatic re-skip",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-10",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Stale sponsor metadata or provider mismatch",
+      "expected": "Reject stale/mismatched metadata; normal eligible playback",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-11",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "No sponsor data, offline or consent denied",
+      "expected": "No external metadata request; status unknown, not falsely ad-free",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "CP-12",
+      "area": "cleanplay",
+      "platform": "Both",
+      "input": "Official embedded/API mode with unsupported ad modification",
+      "expected": "Keep required playback integrity; show unavailable",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-01",
+      "area": "player",
+      "platform": "Both",
+      "input": "Local owner-authorized 60-second synthetic media; offline",
+      "expected": "Play, pause, seek, resume without login or network",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-02",
+      "area": "player",
+      "platform": "Both",
+      "input": "Two queued local items; autoplay disabled",
+      "expected": "Stop at item end; queue remains intact",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-03",
+      "area": "player",
+      "platform": "Both",
+      "input": "Autoplay enabled; next item fails to open",
+      "expected": "Bounded recovery; visible error; no infinite retry",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-04",
+      "area": "player",
+      "platform": "Both",
+      "input": "Rapid item change while prior callback pending",
+      "expected": "Ignore stale callback; current item and queue consistent",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-05",
+      "area": "player",
+      "platform": "Both",
+      "input": "Process restart after progress save",
+      "expected": "Resume valid position for same profile and item; no cross-profile leak",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "PL-06",
+      "area": "player",
+      "platform": "Both",
+      "input": "Storage denied or file removed",
+      "expected": "Typed error; preserve library metadata; no destructive retry",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-01",
+      "area": "tv",
+      "platform": "TV",
+      "input": "Remote-only entry, browse, details, play, pause, seek and exit",
+      "expected": "All essential flows reachable without touch",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-02",
+      "area": "tv",
+      "platform": "TV",
+      "input": "Return from playback to previous catalog",
+      "expected": "Restore stable item focus or nearest available item",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-03",
+      "area": "tv",
+      "platform": "TV",
+      "input": "Open and dismiss player overlay/settings with Back",
+      "expected": "Dismiss topmost surface first; no focus trap",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-04",
+      "area": "tv",
+      "platform": "TV",
+      "input": "CleanPlay settings, unavailable reason and undo",
+      "expected": "Remote accessible; same policy outcomes as mobile",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-05",
+      "area": "tv",
+      "platform": "TV",
+      "input": "Large list with item removal and empty state",
+      "expected": "Focus stays visible and lands on a valid control",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "TV-06",
+      "area": "tv",
+      "platform": "TV",
+      "input": "Reduced motion, large text and visible focus",
+      "expected": "No motion dependency; readable text and clear selection",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "SEC-01",
+      "area": "security",
+      "platform": "Both",
+      "input": "Local media mode with all optional external integrations off",
+      "expected": "Zero outbound network requests during fixture session",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "SEC-02",
+      "area": "security",
+      "platform": "Both",
+      "input": "Malformed provider metadata or oversized response in future adapter fixture",
+      "expected": "Reject bounded invalid data without executing content or crashing",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "SEC-03",
+      "area": "security",
+      "platform": "Both",
+      "input": "Provider unavailable; user has not consented to alternate route",
+      "expected": "No silent provider or privacy-mode fallback",
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "SEC-04",
+      "area": "security",
+      "platform": "Both",
+      "input": "Media from another profile with same display title",
+      "expected": "Stable scoped identity prevents history or preference crossover",
+      "status": "planned_not_executed"
+    }
+  ]
+}
