@@ -1,6 +1,6 @@
 # Dependency admission checkpoint
 
-> Internal document revision: rev.3 · External document version: 0.1.0 · Last edited: 2026-12-28T12:52:17+00:00 · Status: Candidate qualification only
+> Internal document revision: rev.4 · External document version: 0.1.0 · Last edited: 2026-12-28T13:05:13+00:00 · Status: Candidate qualification only
 
 ## NewPipeExtractor v0.27.2
 
@@ -35,3 +35,5 @@ Retain docs-only PR while founder artwork approval remains outstanding. Technica
 See [candidate supply-chain review](DEPENDENCY-SECURITY.md) for nine-component inventory, preliminary advisory results and remaining license/provenance gates.
 
 See [source provenance checkpoint](SOURCE-PROVENANCE.md) for exact source archive and published source-JAR correspondence, repeat binary retrieval and remaining reproducibility gates.
+
+See [native playback artifact review](NATIVE-DEPENDENCIES.md) for Media3 and TV Material candidates independent of the unqualified extractor.

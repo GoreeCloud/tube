@@ -9,6 +9,8 @@ REQUIRED = (
     "docs/COMPETITIVE-OBJECTIVES.md", "docs/INTEGRATIONS.md",
     "docs/ARCHITECTURE.md", "docs/SECURITY.md", "docs/LICENSE-REVIEW.md",
     "docs/UPSTREAM-AUDIT.md", "docs/PROVIDER-CONTRACT.md",
+    "docs/DEPENDENCY-ADMISSION.md", "docs/DEPENDENCY-SECURITY.md",
+    "docs/SOURCE-PROVENANCE.md", "docs/PLAYBACK-ACCEPTANCE.md", "docs/NATIVE-DEPENDENCIES.md",
 )
 for name in REQUIRED:
     path = ROOT / name

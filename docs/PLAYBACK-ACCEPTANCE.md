@@ -1,6 +1,6 @@
 # Initial playback and CleanPlay acceptance contract
 
-> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-28T12:56:36+00:00 · Status: Planned, not runtime-tested
+> Internal document revision: rev.2 · External document version: 0.1.0 · Last edited: 2026-12-28T13:05:13+00:00 · Status: Planned, not runtime-tested
 
 ## Milestone boundary
 
@@ -55,3 +55,5 @@ Machine-readable [acceptance plan](evidence/playback-acceptance-plan.json), SHA-
 4. Prefer first qualified local-media slice using gc-ui/Media3 without extractor integration; select compatible exact Android tooling only on evidence. Then in isolated authorized runner qualify the extractor separately, reproduce distribution, lock and verify full graph, test Kotlin/ABI and Android compatibility before any combined build. No forced downgrades or suppression of checks.
 5. Verify local fixtures offline on phone and TV emulator/device; expand provider-by-provider only with eligibility, security, license and reliability evidence. Obtain API 26 and actual TV device coverage; only Android 36 default x86_64 image observed, not sufficient for TV or minimum-version acceptance.
 6. Require exact revision hosted tests, artifact integrity, signed distribution, restore and rollback before any release. Existing docs CI is not app CI; required status checks remain a separate unresolved gate.
+
+See [native dependency admission](NATIVE-DEPENDENCIES.md) for verified candidate AARs, declared SDK/Kotlin requirements and manifest review.

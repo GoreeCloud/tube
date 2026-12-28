@@ -1,0 +1,317 @@
+{
+  "schema": "tube-native-artifact-review/v1",
+  "status": "candidate_only_not_admitted",
+  "captured_at": "2026-12-28T13:05:13+00:00",
+  "source": "https://dl.google.com/dl/android/maven2/",
+  "components": [
+    {
+      "coordinate": "androidx.media3:media3-exoplayer",
+      "version": "1.11.2",
+      "repository_latest": "1.12.0-rc02",
+      "metadata_sha256": "be103d0ac535e24ccc9cd0e7986a50dada3de6ea47845e33b53199466483e2e5",
+      "pom_sha256": "b7b8f46ea4842c8d91631ab6084d0031400d12ad8011cfc2d84d2c8902bcc6ec",
+      "aar_sha256": "80f9c174ffd0fbdda8aa0078cd48c756a1954ec11b289a1e6fac41f6d02c8f17",
+      "sha256_sidecar_matches": true,
+      "sha1_sidecar_matches": true,
+      "archive_ok": true,
+      "license_pom": [
+        "The Apache Software License, Version 2.0"
+      ],
+      "min_sdk": 23,
+      "min_compile_sdk": 36,
+      "min_agp": "1.0.0",
+      "dependencies": [
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-common",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-container",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-datasource",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-decoder",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-extractor",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-database",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.annotation",
+          "artifactId": "annotation",
+          "version": "1.6.0",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.exifinterface",
+          "artifactId": "exifinterface",
+          "version": "1.3.6",
+          "scope": "runtime"
+        }
+      ],
+      "manifest_permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.WAKE_LOCK"
+      ],
+      "exported_components": [],
+      "advisory_matches": {
+        "osv": 0,
+        "github_reviewed": 0
+      },
+      "admission": "pending_consumer_build"
+    },
+    {
+      "coordinate": "androidx.media3:media3-session",
+      "version": "1.11.2",
+      "repository_latest": "1.12.0-rc02",
+      "metadata_sha256": "fbeeaf71552a6704052b79f4e528c2bd1093674be30813b055bfa9c47e3dc6c2",
+      "pom_sha256": "674fb101200537978d9bc14a1092b9ec56e9d67fe51b2b1680d6f3a9349237e3",
+      "aar_sha256": "dd542b8735a62cc1606f1dff31119cea3261bef0c7f45117f2436271fd65a327",
+      "sha256_sidecar_matches": true,
+      "sha1_sidecar_matches": true,
+      "archive_ok": true,
+      "license_pom": [
+        "The Apache Software License, Version 2.0"
+      ],
+      "min_sdk": 23,
+      "min_compile_sdk": 36,
+      "min_agp": "1.0.0",
+      "dependencies": [
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-common",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.lifecycle",
+          "artifactId": "lifecycle-service",
+          "version": "2.8.0",
+          "scope": "compile"
+        },
+        {
+          "groupId": "org.jetbrains.kotlin",
+          "artifactId": "kotlin-stdlib",
+          "version": "2.2.10",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-datasource",
+          "version": "1.11.2",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.collection",
+          "artifactId": "collection",
+          "version": "1.2.0",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.concurrent",
+          "artifactId": "concurrent-futures",
+          "version": "1.2.0",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.media",
+          "artifactId": "media",
+          "version": "1.7.0",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.core",
+          "artifactId": "core",
+          "version": "1.9.0",
+          "scope": "runtime"
+        }
+      ],
+      "manifest_permissions": [],
+      "exported_components": [
+        {
+          "name": "androidx.media3.session.BluetoothValidationActivity",
+          "permission": "android.permission.BLUETOOTH_PRIVILEGED"
+        }
+      ],
+      "advisory_matches": {
+        "osv": 0,
+        "github_reviewed": 0
+      },
+      "admission": "pending_consumer_build"
+    },
+    {
+      "coordinate": "androidx.media3:media3-ui",
+      "version": "1.11.2",
+      "repository_latest": "1.12.0-rc02",
+      "metadata_sha256": "c8f7bbe104ff1cf7e9e8b7b88748427ef07a1367bc64f724f91855031adc6708",
+      "pom_sha256": "40c55b2af454f7afdc703aaeb1c882386d15f4f878ad714e4121657a19a98077",
+      "aar_sha256": "bbd94f6d0e504931235d87275c3c5bf4f0a48e0008d8d12efc79f96fc8a3011f",
+      "sha256_sidecar_matches": true,
+      "sha1_sidecar_matches": true,
+      "archive_ok": true,
+      "license_pom": [
+        "The Apache Software License, Version 2.0"
+      ],
+      "min_sdk": 23,
+      "min_compile_sdk": 36,
+      "min_agp": "1.0.0",
+      "dependencies": [
+        {
+          "groupId": "androidx.media3",
+          "artifactId": "media3-common",
+          "version": "1.11.2",
+          "scope": "compile"
+        },
+        {
+          "groupId": "org.jetbrains.kotlin",
+          "artifactId": "kotlin-stdlib",
+          "version": "2.2.10",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.annotation",
+          "artifactId": "annotation",
+          "version": "1.6.0",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "androidx.recyclerview",
+          "artifactId": "recyclerview",
+          "version": "1.3.0",
+          "scope": "runtime"
+        }
+      ],
+      "manifest_permissions": [],
+      "exported_components": [],
+      "advisory_matches": {
+        "osv": 0,
+        "github_reviewed": 0
+      },
+      "admission": "pending_consumer_build"
+    },
+    {
+      "coordinate": "androidx.tv:tv-material",
+      "version": "1.1.0",
+      "repository_latest": "1.1.0",
+      "metadata_sha256": "ddefbf5af003f2a8dd49f2eeaa48b619c6fb44eb48900f54c98318f3075f74cb",
+      "pom_sha256": "c09defda299c1d589a6f7675e16729d450d3a91ef5089843fc625bd563f58bc0",
+      "aar_sha256": "492e8302d21a1d1094c8c47af99232f15a41fadc4b4edd8f0920a25f83175b30",
+      "sha256_sidecar_matches": true,
+      "sha1_sidecar_matches": true,
+      "archive_ok": true,
+      "license_pom": [
+        "The Apache Software License, Version 2.0"
+      ],
+      "min_sdk": 23,
+      "min_compile_sdk": 35,
+      "min_agp": "8.6.0",
+      "dependencies": [
+        {
+          "groupId": "androidx.annotation",
+          "artifactId": "annotation",
+          "version": "1.9.1",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.animation",
+          "artifactId": "animation",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.foundation",
+          "artifactId": "foundation",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.foundation",
+          "artifactId": "foundation-layout",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.material",
+          "artifactId": "material-icons-core",
+          "version": "1.7.8",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.runtime",
+          "artifactId": "runtime",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.ui",
+          "artifactId": "ui-text",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.ui",
+          "artifactId": "ui-util",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.ui",
+          "artifactId": "ui",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.compose.ui",
+          "artifactId": "ui-graphics",
+          "version": "1.10.3",
+          "scope": "compile"
+        },
+        {
+          "groupId": "androidx.profileinstaller",
+          "artifactId": "profileinstaller",
+          "version": "1.4.1",
+          "scope": "runtime"
+        },
+        {
+          "groupId": "org.jetbrains.kotlin",
+          "artifactId": "kotlin-stdlib",
+          "version": "2.1.20",
+          "scope": "compile"
+        }
+      ],
+      "manifest_permissions": [],
+      "exported_components": [],
+      "advisory_matches": {
+        "osv": 0,
+        "github_reviewed": 0
+      },
+      "admission": "pending_consumer_build"
+    }
+  ],
+  "limitations": [
+    "Repository checksum sidecars are not independent publisher signatures.",
+    "Direct POM metadata is not a resolved Gradle dependency graph.",
+    "No application build, execution, installation, device test or complete license/SBOM review."
+  ]
+}
