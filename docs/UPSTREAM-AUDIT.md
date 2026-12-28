@@ -1,6 +1,6 @@
 # Upstream qualification checkpoint
 
-> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-28T12:21:45+00:00 · Status: Planning evidence
+> Internal document revision: rev.2 · External document version: 0.1.0 · Last edited: 2026-12-28T12:37:59+00:00 · Status: Planning evidence
 
 ## Scope and evidence
 
@@ -30,3 +30,5 @@ These reports are not reproduced locally. NewPipe #8069: persistent feed filters
 ## Remaining admission checks
 
 Exact source files, dependency locks/artifact hashes, licenses and notices, provider terms and allowed operations, reproducible build, local/TV fixture and real-device acceptance, threat model, MIPS contracts, approved product artwork and native toolchain. Full audit is open.
+
+See [dependency admission checkpoint](DEPENDENCY-ADMISSION.md) for the v0.27.2 exact-tag and distribution review, toolchain mismatch, and unresolved artifact authentication.
