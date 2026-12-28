@@ -1,6 +1,6 @@
 # Dependency admission checkpoint
 
-> Internal document revision: rev.2 · External document version: 0.1.0 · Last edited: 2026-12-28T12:43:45+00:00 · Status: Candidate qualification only
+> Internal document revision: rev.3 · External document version: 0.1.0 · Last edited: 2026-12-28T12:52:17+00:00 · Status: Candidate qualification only
 
 ## NewPipeExtractor v0.27.2
 
@@ -33,3 +33,5 @@ Official YouTube API policies and policy guide checked 2026-12-28: restrict alte
 Retain docs-only PR while founder artwork approval remains outstanding. Technical admission requires source provenance and reproducible distribution, full dependency/SBOM/license review, toolchain conflict checks, synthetic fixtures, real Android/TV testing and all applicable provider rights. No executable application or external deployment.
 
 See [candidate supply-chain review](DEPENDENCY-SECURITY.md) for nine-component inventory, preliminary advisory results and remaining license/provenance gates.
+
+See [source provenance checkpoint](SOURCE-PROVENANCE.md) for exact source archive and published source-JAR correspondence, repeat binary retrieval and remaining reproducibility gates.

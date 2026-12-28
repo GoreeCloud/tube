@@ -1,6 +1,6 @@
 # Candidate supply-chain inventory and security review
 
-> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-28T12:43:45+00:00 · Status: Incomplete candidate qualification
+> Internal document revision: rev.2 · External document version: 0.1.0 · Last edited: 2026-12-28T12:52:17+00:00 · Status: Incomplete candidate qualification
 
 ## Evidence
 
@@ -33,3 +33,5 @@ Syft v1.57.2 offline standalone JAR scan produced a CycloneDX 1.7 result with a 
 ## Next gate
 
 Verify artifact provenance and corresponding source, all file-specific grants, effective dependency graph, signed/locked artifacts, full vulnerability assessment, compatibility and synthetic/native device testing after founder artwork approval. Do not execute or incorporate unqualified dependencies. No application source, install, runtime, release or deployment.
+
+See [source provenance checkpoint](SOURCE-PROVENANCE.md) for JitPack build status, source JAR correspondence and repeat download evidence; no independent binary authentication.
