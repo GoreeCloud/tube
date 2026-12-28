@@ -1,6 +1,6 @@
 # Provider and CleanPlay capability contract
 
-> Internal document revision: rev.1 · External document version: 0.1.0 · Last edited: 2026-12-28T12:21:45+00:00 · Status: Planning evidence
+> Internal document revision: rev.2 · External document version: 0.1.0 · Last edited: 2026-12-28T12:56:36+00:00 · Status: Planning evidence
 
 ## Planned interface (not implemented)
 
@@ -19,3 +19,5 @@ CleanPlay is mandatory at the initial playback milestone and shared on mobile/TV
 | SoundCloud, Bandcamp, MediaCCC | Provider-specific consent, licensing and availability; no blanket download or filtering claims |
 
 Test cases: unknown capability; unsupported operation; expired metadata; provider timeout; invalid/duplicate segment intervals; channel override; user seek/undo; legitimate content preserved; playback continuity; offline cache; privacy-mode consistency; no tracking; mobile/TV policy parity. No real provider stream tests yet.
+
+See [playback acceptance](PLAYBACK-ACCEPTANCE.md) for shared policy, deterministic local fixtures, lifecycle and D-pad expectations. No runtime evidence.
